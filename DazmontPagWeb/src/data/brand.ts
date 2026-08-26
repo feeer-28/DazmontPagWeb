@@ -44,7 +44,6 @@ export const brandData = {
     { label: 'Nuestro café', href: '#coffee-profile' },
     { label: 'Origen', href: '#origin' },
     { label: 'Historia', href: '#brand-story' },
-    { label: 'Contacto', href: '#contact' }
   ]
 }
 

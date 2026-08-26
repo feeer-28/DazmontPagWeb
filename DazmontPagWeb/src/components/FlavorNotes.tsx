@@ -14,9 +14,9 @@ const flavorImages = {
 
 export default function FlavorNotes() {
   return (
-    <section className="py-24 md:py-32 lg:py-40 bg-stone-50">
+    <section className="py-16 md:py-20 lg:py-24 bg-stone-50">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 md:mb-12">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-stone-900 mb-4">
             Notas de sabor
           </h2>

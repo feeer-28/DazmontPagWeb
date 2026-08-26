@@ -6,7 +6,7 @@ export default function BrandStory() {
   return (
     <section
       id="brand-story"
-      className="py-24 md:py-32 lg:py-40 bg-white"
+      className="py-16 md:py-20 lg:py-24 bg-white"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -45,9 +45,6 @@ export default function BrandStory() {
               alt="Taza de café DAZMONT con logo"
               className="w-full h-[400px] md:h-[500px] object-cover"
             />
-            <p className="mt-4 text-sm text-stone-500 italic text-center">
-              * Imagen provisional del logo en taza - será reemplazada por fotografía real
-            </p>
           </motion.div>
         </div>
       </div>

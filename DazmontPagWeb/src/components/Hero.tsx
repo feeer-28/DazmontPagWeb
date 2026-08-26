@@ -2,7 +2,7 @@ import { ArrowDown } from 'lucide-react'
 import { brandData } from '../data/brand'
 import { motion } from 'framer-motion'
 import heroImage from '../assets/images/granos de cafe.jpg'
-import logoImage from '../assets/images/logoDazmont.jpeg'
+import logoImage from '../assets/images/logoDazmont2.png'
 
 export default function Hero() {
   const scrollToNext = () => {
@@ -36,7 +36,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="w-64 md:w-80 lg:w-96 mb-6"
+          className="w-20 md:w-25 lg:w-20 mx-auto mb-6"
         />
 
         {/* Brand Name */}
@@ -44,7 +44,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 tracking-wider"
+          className="text-5xl md:text-6xl lg:text-7xl font-normal text-white mb-4 tracking-wider uppercase"
         >
           DAZMONT
         </motion.h1>
@@ -54,7 +54,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-xl md:text-2xl lg:text-3xl text-white/90 mb-4 tracking-wide"
+          className="text-xl md:text-2xl lg:text-3xl font-light text-white/90 mb-4 tracking-wide uppercase"
         >
           Café de Cajibío, Cauca, Colombia
         </motion.p>
@@ -75,7 +75,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.8 }}
           onClick={scrollToNext}
-          className="group bg-white text-black px-8 py-4 text-sm tracking-widest hover:bg-amber-100 transition-colors duration-300"
+          className="group bg-white text-black px-8 py-4 text-sm tracking-widest hover:bg-amber-200 transition-colors duration-300"
         >
           DESCUBRIR NUESTRO CAFÉ
         </motion.button>

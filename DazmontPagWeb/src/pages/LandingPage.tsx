@@ -6,7 +6,7 @@ import CoffeeProfile from '../components/CoffeeProfile'
 import FlavorNotes from '../components/FlavorNotes'
 import ProductSection from '../components/ProductSection'
 import CoffeeJourney from '../components/CoffeeJourney'
-import Gallery from '../components/Gallery'
+import Reviews from '../components/Gallery'
 import BrandStory from '../components/BrandStory'
 import ContactSection from '../components/ContactSection'
 import Footer from '../components/Footer'
@@ -22,7 +22,7 @@ function Landing() {
       <FlavorNotes />
       <ProductSection />
       <CoffeeJourney />
-      <Gallery />
+      <Reviews />
       <BrandStory />
       <ContactSection />
       <Footer />

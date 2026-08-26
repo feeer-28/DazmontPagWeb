@@ -33,7 +33,7 @@ export default function Navbar() {
           {/* Logo */}
           <a
             href="#hero"
-            className="text-2xl md:text-3xl font-bold tracking-wider text-white"
+            className="text-2xl md:text-3xl font-normal tracking-wider text-white uppercase"
             onClick={(e) => {
               e.preventDefault()
               scrollToSection('#hero')
@@ -52,7 +52,7 @@ export default function Navbar() {
                   e.preventDefault()
                   scrollToSection(link.href)
                 }}
-                className="text-white/80 hover:text-white transition-colors text-sm tracking-wide"
+                className="text-white/90 hover:text-amber-200 transition-colors text-sm tracking-wide"
               >
                 {link.label}
               </a>
@@ -63,7 +63,7 @@ export default function Navbar() {
                 e.preventDefault()
                 scrollToSection('#contact')
               }}
-              className="bg-white text-black px-6 py-2 text-sm tracking-wide hover:bg-amber-100 transition-colors"
+              className="bg-white text-black px-6 py-2 text-sm tracking-wide hover:bg-amber-200 transition-colors"
             >
               CONTACTO
             </a>
